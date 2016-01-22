@@ -3,12 +3,6 @@ Before accessing Dashboard, make sure you've read [first time logging in](https:
 
 Pre-configure your meters and rates based on your deployment via [configuration guide](https://github.com/icclab/cyclops-dashboard/wiki/Configuring-meters-and-rates).
 
-In order to use Dashboard with OpenAM, please consult this [guide](https://github.com/icclab/cyclops-dashboard/wiki/OpenAM-installation).
-
-Other articles:
-* [Development Environment](https://github.com/icclab/cyclops-dashboard/wiki/Setting-Up-Development-Environment)
-* [Communication Flow](https://github.com/icclab/cyclops-dashboard/wiki/Communication-Flow)
-
 ***
 ### Components & Libraries Used
   * <a href="https://angularjs.org">AngularJS</a>
