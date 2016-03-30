@@ -1,4 +1,7 @@
 # Cyclops Dashboard Wiki
+
+Setting correctly the configuration variables is necessary in order to make Cyclops work properly. If there is any doubt about the meaning of the variables you can find all the documentation in the [configuration variables guide](https://github.com/icclab/cyclops-udr/wiki/Configuration-Documentation).
+
 Before accessing Dashboard, make sure you've read [first time logging in](https://github.com/icclab/cyclops-dashboard/wiki/First-time-logging-in) guide.
 
 Pre-configure your meters and rates based on your deployment via [configuration guide](https://github.com/icclab/cyclops-dashboard/wiki/Configuring-meters-and-rates).
