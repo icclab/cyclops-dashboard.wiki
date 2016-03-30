@@ -62,13 +62,13 @@ PREDICTION_URL=http://localhost:8080/prediction                        #Predicti
 
 Keystone variables *(Openstack usecase Environment=Openstack)*
 ```openstack
-KEYSTONE_CYCLOPS_USERNAME=username                #Keystone username (the account will require ceilometer access rights)
-KEYSTONE_CYCLOPS_PASSWORD=password                #Keystone password
-KEYSTONE_CYCLOPS_DOMAIN=default                   #OpenStack domain
-KEYSTONE_TENANT_NAME=services                     #OpenStack tenant name where the user is created
-KEYSTONE_TOKEN_URL=http://server:5000/v2.0        #Keystone token url
-KEYSTONE_METERS_URL=http://server:8777/           #Ceilometer url
-CeilometerURL=http://server:8777/                 #Ceilometer url
-KeystoneURL=http://server:5000/v2.0               #Keystone token url
+KEYSTONE_CYCLOPS_USERNAME=username                  #Keystone username (the account will require ceilometer access rights)
+KEYSTONE_CYCLOPS_PASSWORD=password                  #Keystone password
+KEYSTONE_CYCLOPS_DOMAIN=default                     #OpenStack domain
+KEYSTONE_TENANT_NAME=services                       #OpenStack tenant name where the user is created
+KEYSTONE_TOKEN_URL=http://server:5000/v2.0          #Keystone token url
+KEYSTONE_METERS_URL=http://server:8777/             #Ceilometer url
+CeilometerURL=http://server:8777/                   #Ceilometer url
+KeystoneURL=http://server:5000/v2.0                 #Keystone token url
 ```
 
