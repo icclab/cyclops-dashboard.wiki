@@ -1,0 +1,3 @@
+# Cyclops Dashboard Wiki
+
+Setting correctly the configuration variables is necessary in order to make Cyclops work properly. Before accessing Dashboard, make sure you've set the variables in the configuration file correctly. If there is any doubt about the meaning of the variables you can find all the documentation in the [configuration variables guide](https://github.com/icclab/cyclops-dashboard/wiki/Configuration-Documentation-v0.2.0).
