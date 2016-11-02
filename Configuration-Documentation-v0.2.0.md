@@ -2,7 +2,7 @@
 
 **OpenStack variables**
 
-This variables are needed in order to use Keystone service. In this case **keystoneAccount** needs to be either part of the services tenant or an admin account which is present in all the tenants. However, we recommend the first option as it is easier to create a new account into the **services** tenant than adding the admin user to all the tenants.
+This variables are needed in order to use Keystone service. In this case *keystoneAccount* needs to be either part of the services tenant or an admin account which is present in all the tenants. However, we recommend the first option as it is easier to create a new account into the *services* tenant than adding the admin user to all the tenants.
 ```
 keystoneUrl=http://IP:5000/v2.0          # Keystone User endpoint.
 keystoneAdminUrl=http://IP:35357/v2.0    # Keystone Admin endpoint.
